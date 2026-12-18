@@ -1,5 +1,16 @@
 # 更新日志
 
+## 1.0.0
+
+首个正式版：`koishi-plugin-qq-chat-agent` QQ 群聊 / 私聊 AI Agent 全家桶元包。
+
+### 新增
+- 一键纳入 7 个 `@nestim/*` 官方插件（主插件、`qqgm-sqlite`、`qqgm-webui`、`qqgm-monitor`、`qqgm-chat-style`、`qqgm-meme`、`qqgm-private`），零代码复制；
+- 提供三层配置体验：顶部「快速上手」8 个常用项（并在 `main` 进阶 Schema 中去重）、中间 6 个模块总开关、底部各子插件原生进阶配置分组；
+- 默认开启 `enableAiReply`、`enableSqlite`、`enableWebui`、`enableMonitor`；默认关闭 `enableAiModeration`、`enableChatStyle`、`enableMeme`、`enablePrivate`；
+- 内置 `node:sqlite` 运行时检测与平滑降级（Node 18/20 回退内置存储不崩溃）及旧版独立插件防重复挂载保护；
+- 暴露 `qqChatAgentSuite` 运行时契约，配合 `@nestim/koishi-plugin-qqgm-webui@^1.2.1` 实现嵌套配置与状态识别的完整打通。
+
 ## 1.0.0-1
 
 ### 新增
