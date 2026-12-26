@@ -1,5 +1,28 @@
 # 更新日志
 
+## 1.0.1
+
+正式版（closes #1）。
+
+### 改进与依赖升级
+
+- **完善 `README.md` 文档与使用指南（closes #1）**：
+  - 新增从零上手 4 步教程、环境要求、常用群内指令速查、进阶模块开启指南、旧版迁移说明与 FAQ；
+  - 补充独立 WebUI 访问地址、`allowRemote` 远程访问开关、`token` 密令配置及携带方式（Query `?token=...` 与 `Authorization: Bearer ...`）；
+  - 新增更新日志（Changelog）章节与 `CHANGELOG.md` 链接。
+- **升级核心子插件依赖下限**：
+  - `@nestim/koishi-plugin-qq-group-manager`: `^2.0.1` → `^2.0.2`（新增 `save_memory` 工具、5 层防幻觉护栏、记忆整理真实删除统计）
+  - `@nestim/koishi-plugin-qqgm-sqlite`: `^1.2.0` → `^1.2.1`（修复记忆整理/压缩只增不删）
+  - `@nestim/koishi-plugin-qqgm-webui`: `^1.2.1` → `^1.2.2`（配置保存自动热重载、监控页日历导出/每日金额明细/对齐趋势图与 Alpine 时区修复）
+
+### 兼容性
+
+- 100% 向后兼容 `1.0.0`；回滚可执行 `git checkout v1.0.0` 或重装 `koishi-plugin-qq-chat-agent@1.0.0`。
+
+### 测试
+
+- 全量 `npm test` 通过。
+
 ## 1.0.0
 
 首个正式版：`koishi-plugin-qq-chat-agent` QQ 群聊 / 私聊 AI Agent 全家桶元包。

@@ -198,7 +198,12 @@
 
 完整版本记录请查看 [CHANGELOG.md](./CHANGELOG.md)。
 
-### 1.0.0（当前正式版）
+### 1.0.1（当前正式版）
+
+- 完善 README 从零上手教程、独立 WebUI 与 `allowRemote` / `token` 密令说明、常用指令速查、进阶模块开启指南、迁移说明、FAQ 及更新日志章节；
+- 升级核心子插件依赖至 `@nestim/koishi-plugin-qq-group-manager@^2.0.2`、`@nestim/koishi-plugin-qqgm-sqlite@^1.2.1`、`@nestim/koishi-plugin-qqgm-webui@^1.2.2`。
+
+### 1.0.0
 
 - 一键纳入 7 个 `@nestim/*` 官方插件（主插件、`qqgm-sqlite`、`qqgm-webui`、`qqgm-monitor`、`qqgm-chat-style`、`qqgm-meme`、`qqgm-private`），零代码复制；
 - 提供三层配置体验：顶部「快速上手」8 个常用项、中间 6 个模块总开关、底部各子插件原生进阶配置分组；
