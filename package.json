@@ -1,6 +1,6 @@
 {
   "name": "koishi-plugin-qq-chat-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "QQ 群聊/私聊 AI Agent 全家桶（Koishi 元包）：一键集成 AI 陪聊、长期记忆、联网搜索、自主群管、聊天风格、表情包、监控与独立 WebUI，按需开关启用。",
   "main": "index.js",
   "files": [
@@ -40,9 +40,9 @@
     "全家桶"
   ],
   "dependencies": {
-    "@nestim/koishi-plugin-qq-group-manager": "^2.0.1",
-    "@nestim/koishi-plugin-qqgm-sqlite": "^1.2.0",
-    "@nestim/koishi-plugin-qqgm-webui": "^1.2.1",
+    "@nestim/koishi-plugin-qq-group-manager": "^2.0.2",
+    "@nestim/koishi-plugin-qqgm-sqlite": "^1.2.1",
+    "@nestim/koishi-plugin-qqgm-webui": "^1.2.2",
     "@nestim/koishi-plugin-qqgm-monitor": "^1.3.0",
     "@nestim/koishi-plugin-qqgm-chat-style": "^1.3.0",
     "@nestim/koishi-plugin-qqgm-meme": "^1.2.2",
